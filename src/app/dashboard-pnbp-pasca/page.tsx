@@ -59,7 +59,8 @@ export default function DashboardPNBPPascaPage() {
               <iframe
                 width="100%"
                 height="100%"
-                src="https://lookerstudio.google.com/embed/reporting/88b64932-17d2-49ff-86b7-6a03f4f4751f/page/Gz38D"
+                src="https://dashboardsipari.retool.com/embedded/public/f64cc6a7-01d4-4fba-889e-681dcc100ecf/Index"
+                // src="https://lookerstudio.google.com/embed/reporting/88b64932-17d2-49ff-86b7-6a03f4f4751f/page/Gz38D"
                 frameBorder="0"
                 style={{ border: 0 }}
                 allowFullScreen
